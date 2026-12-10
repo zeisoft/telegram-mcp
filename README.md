@@ -47,7 +47,7 @@ From the Connections screen. It proves the whole path (token, bot and chat) rath
 
 **5. Add HeyMetra to the assistant you use**
 
-Claude, ChatGPT, Grok, Perplexity, Claude Code, Codex, Cursor or Antigravity. Your assistant can then send to this chat. To approve each message first, switch on Ask before sending on the connection.
+Claude, ChatGPT, Grok, Perplexity, Claude Code, Codex, Cursor or Antigravity. Your assistant can then send to this chat, and it asks you before it sends.
 
 Watch what you paste:
 
@@ -172,26 +172,26 @@ Full walkthrough: [heymetra.com/mcp/antigravity/](https://heymetra.com/mcp/antig
 
 ## What it may and may not touch
 
-Send a message to the linked Telegram chat. It cannot be recalled. Switch on Ask before sending to approve each one first.
+Send a message to the linked Telegram chat. It cannot be recalled. Your AI assistant asks you before it sends.
 
-Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 
 Permissions are switched on per connection, and one you leave off is a tool your assistant never sees.
 
 | Permission | What it covers | Changes anything? |
 |---|---|---|
-| **Send messages** | Let your assistant send to this chat. Turn it off and only the test button can reach it. | Yes — every change waits for your approval |
-| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also propose changes: none is applied until you approve it, and HeyMetra cannot undo one afterwards. | Yes — every change waits for your approval |
+| **Send messages** | Let your assistant send to this chat. Turn it off and only the test button can reach it. | Yes — your AI assistant asks you before each change |
+| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also make changes: your assistant asks you before each one, and HeyMetra cannot undo one afterwards. | Yes — your AI assistant asks you before each change |
 
 <details>
 <summary>What each permission lets an assistant do, in full</summary>
 
-- Send a message to the linked Telegram chat. It cannot be recalled. Switch on Ask before sending to approve each one first.
+- Send a message to the linked Telegram chat. It cannot be recalled. Your AI assistant asks you before it sends.
 - Ask anything about this account and get the answer from its live data. Reads only, and the figures are the provider's own rather than ones HeyMetra has checked.
-- Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+- Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 </details>
 
-It sends at most 20 messages a rolling day, counted separately from account changes. Turn on Ask before sending and every message waits for your yes first. [How that works](https://heymetra.com/security/).
+It sends at most 20 messages a rolling day, counted separately from account changes. Your AI assistant asks you before each message. [How that works](https://heymetra.com/security/).
 
 ## When something goes wrong
 
@@ -233,7 +233,7 @@ It sends at most 20 messages a rolling day, counted separately from account chan
 
 ## What HeyMetra does with Telegram
 
-Connect your own bot and press Start to link the chat, then send a test message from HeyMetra to confirm it arrives. After that, your assistant can send to that same chat. To see each message first, switch on Ask before sending for this connection. Whoever is in that chat sees it, and a sent message cannot be recalled. Your assistant can also ask the bot about that chat, and the bot sees only what is addressed to it: the one chat you linked.
+Connect your own bot and press Start to link the chat, then send a test message from HeyMetra to confirm it arrives. After that, your assistant can send to that same chat. Your AI assistant asks you before each message goes out. Whoever is in that chat sees it, and a sent message cannot be recalled. Your assistant can also ask the bot about that chat, and the bot sees only what is addressed to it: the one chat you linked.
 
 <details>
 <summary>About Telegram</summary>
@@ -251,7 +251,7 @@ The reason to send to Telegram through HeyMetra rather than through a server tha
 
 **Analytics** — [Google Analytics 4](https://github.com/zeisoft/google-analytics-4-mcp) · [Google Search Console](https://github.com/zeisoft/google-search-console-mcp) · [PostHog](https://github.com/zeisoft/posthog-mcp)
 
-**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [Amazon Seller Central](https://github.com/zeisoft/amazon-seller-central-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
+**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
 
 **Revenue & CRM** — [Stripe](https://github.com/zeisoft/stripe-mcp) · [Zoho CRM](https://github.com/zeisoft/zoho-crm-mcp) · [Zoho SalesIQ](https://github.com/zeisoft/zoho-salesiq-mcp) · [Zoho Marketing Automation](https://github.com/zeisoft/zoho-marketing-automation-mcp)
 
